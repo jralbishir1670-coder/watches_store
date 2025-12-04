@@ -1,0 +1,315 @@
+/* Admin Dashboard Layout */
+
+/* General Reset */
+body {
+  margin: 0;
+  background: #f4f4f4;
+}
+
+a {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+a:hover {
+  opacity: 0.8;
+  background-color: white;
+  color: #000;
+}
+
+/* Header */
+.dashboard-header {
+   padding: 1rem 2rem;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 0 0 8px 8px;
+}
+
+.dashboard-header h1 a {
+  font-size: 1.8rem;
+  color: white;
+}
+.d-flex {
+  display: flex;
+}
+
+.justify-content-end {
+  justify-content: end;
+}
+
+.btn {
+  padding-inline: 32px;
+  padding-block: 8px;
+  text-decoration: none;
+  color: inherit;
+  border-radius: 8px;
+}
+.btn-primary {
+  background-color: #000;
+  color: #ffffff;
+}
+
+/* Sidebar */
+.dashboard-sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100vh;
+  background: #34495e;
+  color: white;
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dashboard-sidenav .profile {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.dashboard-sidenav .profile img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 0.5rem;
+}
+
+.dashboard-sidenav nav {
+  width: 100%;
+}
+
+.dashboard-sidenav nav a {
+  display: block;
+  padding: 0.8rem 1rem;
+  margin: 0.5rem 0;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.dashboard-sidenav nav a:hover {
+  background: white;
+  color: #34495e;
+}
+
+/* Main Content */
+.dashboard-main {
+  margin-left: 270px;
+  padding: 2rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-main h2 {
+  font-size: 2rem;
+  color: inherit;
+}
+
+.dashboard-main p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.8rem 1.2rem;
+  background: #34495e;
+  color: white;
+  border-radius: 5px;
+  border: none;
+  justify-content: flex-end;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2rem 0;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+table thead {
+  background: #34495e;
+  color: white;
+}
+
+table th,
+table td {
+  padding: 1rem;
+  text-align: left;
+
+}
+
+table th {
+  font-weight: bold;
+}
+
+table tbody tr:nth-child(odd) {
+  background: #f9f9f9;
+}
+
+table tbody tr:hover {
+  background: #f1f1f1;
+}
+
+table img {
+  border-radius: 8px;
+}
+
+/* ============================== LOGIN ==================================== */
+
+.login-form {
+  max-width: 400px;
+  margin: 2rem auto; /* Center the form */
+  padding: 2rem;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-form h2 {
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+  color: inherit;
+}
+
+.login-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.login-form label {
+  text-align: left;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.login-form input[type="email"],
+.login-form input[type="password"] {
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: 1px solid #34495e;
+  /* border: none; */
+  border-radius: 5px;
+  outline: none;
+}
+
+.login-form input[type="email"]:focus,
+.login-form input[type="password"]:focus {
+  box-shadow: 0 0 5px rgba(32, 33, 33, 0.8);
+}
+
+.login-form button {
+  padding: 0.8rem;
+  font-size: 1rem;
+  font-weight: bold;
+  color: white;
+  background: #34495e;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.delete-btn {
+  padding: 0.6rem 1rem;
+  background: #d9534f; /* Red for delete */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.delete-btn:hover {
+  background: #c9302c;
+}
+
+.login-form p {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.login-form a {
+  color: green;
+  text-decoration: underline;
+}
+
+/* ============================== LOGIN ==================================== */
+
+/* ============================= Settings ========================== */
+
+/* Settings Page Styling */
+main.main-content form {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+main.main-content form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: inherit;
+}
+
+main.main-content form input[type="text"],
+main.main-content form input[type="email"],
+main.main-content form input[type="file"],
+main.main-content form button {
+  display: block;
+  width: 100%;
+  margin-bottom: 1.5rem;
+  padding: 0.8rem;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+main.main-content form input[type="file"] {
+  padding: 0.3rem;
+}
+
+main.main-content form button {
+  color: white;
+  background: #34495e;
+  font-weight: bold;
+  border: none;
+  border: 1px solid #34495e;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+/* Profile Image Section */
+.profile-image-section {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.profile-image-preview {
+  margin-bottom: 1rem;
+}
+
+.profile-image-preview img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* ============================= Settings ========================== */
+
+/* ============================= AddProduct ========================== */
+
+/* ============================= AddProduct ========================== */
